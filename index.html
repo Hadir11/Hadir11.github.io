@@ -264,7 +264,7 @@
             </div>
           </article>
 
-                    <!-- SmartShelf -->
+                              <!-- SmartShelf -->
           <article class="card">
             <p class="card-tag">Projet personnel - Vision par ordinateur</p>
             <h3>SmartShelf - Assistant d'inventaire intelligent</h3>
@@ -273,10 +273,43 @@
               Le système analyse des images d'étagères pour détecter automatiquement les produits, puis estime les besoins à venir
               afin d'anticiper les ruptures.
             </p>
-            <div class="project-gallery">
-              <img src="assets/images/smartshelf-dashboard.png" alt="SmartShelf - tableau de bord" loading="lazy">
-              <img src="assets/images/smartshelf-detection.png" alt="SmartShelf - détection de produits" loading="lazy">
-              <img src="assets/images/smartshelf-previsions.png" alt="SmartShelf - prévisions des ventes" loading="lazy">
+            <div class="gallery-grid" aria-label="Captures du projet SmartShelf">
+              <figure class="gallery-item">
+                <button class="gallery-btn" type="button"
+                  data-full="assets/images/smartshelf-dashboard.png"
+                  data-alt="SmartShelf - tableau de bord"
+                  data-caption="Tableau de bord : indicateurs de stock, alertes et activité récente.">
+                  <img src="assets/images/smartshelf-dashboard.png" alt="SmartShelf - tableau de bord" loading="lazy">
+                </button>
+                <figcaption>Tableau de bord</figcaption>
+              </figure>
+              <figure class="gallery-item">
+                <button class="gallery-btn" type="button"
+                  data-full="assets/images/smartshelf-produits.png"
+                  data-alt="SmartShelf - gestion des produits"
+                  data-caption="Gestion des produits : catalogue, catégories, stocks et seuils d'alerte.">
+                  <img src="assets/images/smartshelf-produits.png" alt="SmartShelf - gestion des produits" loading="lazy">
+                </button>
+                <figcaption>Produits &amp; stock</figcaption>
+              </figure>
+              <figure class="gallery-item">
+                <button class="gallery-btn" type="button"
+                  data-full="assets/images/smartshelf-detection.png"
+                  data-alt="SmartShelf - détection de produits"
+                  data-caption="Détection YOLO : analyse d'une image d'étagère, comptage et annotation des produits.">
+                  <img src="assets/images/smartshelf-detection.png" alt="SmartShelf - détection de produits" loading="lazy">
+                </button>
+                <figcaption>Détection YOLO</figcaption>
+              </figure>
+              <figure class="gallery-item">
+                <button class="gallery-btn" type="button"
+                  data-full="assets/images/smartshelf-previsions.png"
+                  data-alt="SmartShelf - ventes et prévisions"
+                  data-caption="Ventes et prévisions : historique, demande estimée et recommandation de réapprovisionnement.">
+                  <img src="assets/images/smartshelf-previsions.png" alt="SmartShelf - ventes et prévisions" loading="lazy">
+                </button>
+                <figcaption>Ventes &amp; prévisions</figcaption>
+              </figure>
             </div>
             <ul class="project-points">
               <li><strong>Vision :</strong> détection et comptage de produits sur images d'étagères avec YOLO et OpenCV.</li>
