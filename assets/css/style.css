@@ -179,3 +179,8 @@ ul{padding:0;list-style:none}
 .sirh-gallery .gallery-item figcaption{font-size:.8rem;padding:.55rem .7rem}
 @media (max-width: 720px){.sirh-gallery{grid-template-columns:1fr 1fr}}
 @media (max-width: 420px){.sirh-gallery{grid-template-columns:1fr}}
+
+.smartshelf-gallery{grid-template-columns:repeat(4,1fr);gap:.8rem}
+.smartshelf-gallery .gallery-item figcaption{font-size:.8rem;padding:.55rem .7rem}
+@media (max-width: 900px){.smartshelf-gallery{grid-template-columns:repeat(2,1fr)}}
+@media (max-width: 420px){.smartshelf-gallery{grid-template-columns:1fr}}
