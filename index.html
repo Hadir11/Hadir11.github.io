@@ -264,29 +264,34 @@
             </div>
           </article>
 
-          <!-- SmartShelf -->
+                    <!-- SmartShelf -->
           <article class="card">
-            <p class="card-tag">Projet personnel — Vision par ordinateur</p>
-            <h3>SmartShelf — Assistant d'inventaire intelligent</h3>
+            <p class="card-tag">Projet personnel - Vision par ordinateur</p>
+            <h3>SmartShelf - Assistant d'inventaire intelligent</h3>
             <p>
-              Assistant d'inventaire qui combine vision par ordinateur et prévision de la demande pour faciliter le suivi des stocks.
+              Application web qui combine vision par ordinateur et prévision de la demande pour faciliter le suivi des stocks.
               Le système analyse des images d'étagères pour détecter automatiquement les produits, puis estime les besoins à venir
               afin d'anticiper les ruptures.
             </p>
+            <div class="project-gallery">
+              <img src="assets/images/smartshelf-dashboard.png" alt="SmartShelf - tableau de bord" loading="lazy">
+              <img src="assets/images/smartshelf-detection.png" alt="SmartShelf - détection de produits" loading="lazy">
+              <img src="assets/images/smartshelf-previsions.png" alt="SmartShelf - prévisions des ventes" loading="lazy">
+            </div>
             <ul class="project-points">
-              <li><strong>Vision :</strong> détection de produits sur images d'étagères avec YOLO et OpenCV.</li>
-              <li><strong>Prévision :</strong> module d'estimation des besoins pour aider à la décision de réapprovisionnement.</li>
-              <li><strong>Application :</strong> interface Angular, API FastAPI et base PostgreSQL.</li>
+              <li><strong>Vision :</strong> détection et comptage de produits sur images d'étagères avec YOLO et OpenCV.</li>
+              <li><strong>Prévision :</strong> estimation des besoins (moyenne mobile / régression) et recommandation de réapprovisionnement.</li>
+              <li><strong>Application :</strong> interface Angular, API FastAPI et base de données (SQLite).</li>
             </ul>
             <ul class="tags" aria-label="Technologies SmartShelf">
-              <li>Python</li><li>YOLO</li><li>OpenCV</li><li>FastAPI</li><li>Angular</li><li>PostgreSQL</li>
+              <li>Python</li><li>YOLO</li><li>OpenCV</li><li>FastAPI</li><li>Angular</li><li>SQLite</li>
             </ul>
               <div class="card-links">
-                <a href="https://github.com/Hadir11/SmartShelf" target="_blank" rel="noopener noreferrer">Voir le code sur GitHub &rarr;</a>
+                <a class="btn small" href="https://github.com/Hadir11/SmartShelf" target="_blank" rel="noopener noreferrer">Voir le code sur GitHub &rarr;</a>
               </div>
           </article>
 
-          <!-- BI -->
+<!-- BI -->
           <article class="card featured">
             <div class="project-content">
               <p class="card-tag">Projet académique — BI &amp; Entrepôt de données (équipe de 3)</p>
