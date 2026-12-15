@@ -1,142 +1,528 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Hadir Mejri – Portfolio</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap">
-<style>
-:root{--bg:#f6f5fb;--card:#ffffff;--ink:#1d1a33;--soft:#5e5a78;--hero:#2a1b6e;--hero-ink:#ffffff;--accent:#ffb84d;--violet:#6b4de6;--teal:#12a594;--rose:#e0457b;--line:#e2dff0;
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12102a;--card:#1c1940;--ink:#efedfb;--soft:#aaa6c9;--hero:#231760;--line:#312d63;--violet:#9a84ff;--teal:#35d0bd;--rose:#ff6f9f;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#12102a;--card:#1c1940;--ink:#efedfb;--soft:#aaa6c9;--hero:#231760;--line:#312d63;--violet:#9a84ff;--teal:#35d0bd;--rose:#ff6f9f;color-scheme:dark}
-html{scroll-padding-top:4.5rem;scroll-behavior:smooth}
-*,*::before,*::after{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1.02rem/1.65 "DM Sans",system-ui,sans-serif}
-a{color:inherit}
-a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-h1,h2,h3{font-family:Sora,"Trebuchet MS",sans-serif;margin:0;line-height:1.15}
-header{position:sticky;top:0;z-index:5;background:var(--hero);color:var(--hero-ink);padding:.8rem 1.5rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
-header strong{font-family:Sora,sans-serif}
-nav{display:flex;gap:1.3rem;flex-wrap:wrap;font-weight:500}
-nav a{text-decoration:none;opacity:.9}
-nav a:hover{text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:6px}
-.hero{background:var(--hero);color:var(--hero-ink);padding:5rem 1.5rem 6rem;text-align:center}
-.hero h1{font-size:clamp(2.6rem,8vw,5rem);font-weight:800;letter-spacing:-.03em}
-.hero p{max-width:38rem;margin:1.3rem auto 0;font-size:1.2rem;opacity:.92}
-.boutons{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;margin-top:2rem}
-.btn{display:inline-block;padding:.8rem 1.5rem;border-radius:.7rem;font-weight:700;text-decoration:none}
-.btn.plein{background:var(--accent);color:#2a1b6e}
-.btn.vide{border:2px solid rgba(255,255,255,.6);color:#fff}
-main{max-width:66rem;margin:0 auto;padding:0 1.5rem 4rem}
-section{padding-top:3.5rem}
-h2{font-size:1.8rem;font-weight:700;margin-bottom:.4rem}
-.sous{color:var(--soft);margin:0 0 1.6rem}
-.grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1.3rem}
-.carte{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--violet);border-radius:.9rem;padding:1.4rem}
-.carte.t{border-top-color:var(--teal)}.carte.r{border-top-color:var(--rose)}.carte.a{border-top-color:var(--accent)}
-.carte h3{font-size:1.2rem;margin-bottom:.5rem}
-.carte p{margin:.4rem 0 .9rem;color:var(--soft)}
-.phare{grid-column:1/-1;border-top-width:8px;padding:1.8rem}
-.phare h3{font-size:1.6rem}
-.type{font-size:.9rem;font-weight:700;color:var(--violet);margin-bottom:.3rem}
-.puces{display:flex;flex-wrap:wrap;gap:.4rem;padding:0;margin:0;list-style:none}
-.puces li{background:var(--bg);border:1px solid var(--line);padding:.1rem .7rem;border-radius:99px;font-size:.88rem;font-weight:500}
-.manque{border:2px dashed var(--rose);border-radius:.6rem;padding:.6rem .9rem;color:var(--soft)}
-.manque b{color:var(--rose)}
-.lien{font-weight:700;color:var(--violet)}
-.contact{background:var(--hero);color:var(--hero-ink);border-radius:1rem;padding:2rem;margin-top:3.5rem}
-.contact h2{margin-bottom:1rem}
-.contact p{margin:.3rem 0}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hadir Mejri | Étudiante ingénieure</title>
+  <meta name="description" content="Portfolio de Hadir Mejri, étudiante ingénieure en informatique (génie logiciel) à l'ISIMS. Projets IoT, systèmes embarqués, visualisation 3D, développement web et IA.">
+  <meta name="author" content="Hadir Mejri">
+  <meta property="og:title" content="Hadir Mejri | Portfolio">
+  <meta property="og:description" content="Portfolio de Hadir Mejri, étudiante ingénieure en informatique. Découvrez mes projets, mes compétences et mon parcours.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/hadir-mejri.jpg">
+  <meta property="og:locale" content="fr_FR">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Sora:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-<header>
-<strong>Hadir Mejri</strong>
-<nav aria-label="Sections"><a href="#projets">Projets</a><a href="#domaines">Domaines</a><a href="#competences">Compétences</a><a href="#contact">Contact</a></nav>
-</header>
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
 
-<div class="hero">
-<h1>Hadir Mejri</h1>
-<p>Étudiante ingénieure en informatique, 3ème année à l’ISIMS de Sfax. Je construis des applications complètes et je cherche un stage de fin d’études (PFE).</p>
-<div class="boutons"><a class="btn plein" href="#projets">Voir mes projets</a><a class="btn vide" href="#contact">Me contacter</a></div>
-</div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#accueil" aria-label="Hadir Mejri - Accueil">Hadir <span>Mejri</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Ouvrir le menu">
+        <span aria-hidden="true">&#9776;</span> Menu
+      </button>
+      <nav id="nav-links" class="nav-links" aria-label="Navigation principale">
+        <a href="#projets">Projets</a>
+        <a href="#competences">Compétences</a>
+        <a href="#formation">Formation</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-<main>
-<section id="projets">
-<h2>Mes projets</h2>
-<p class="sous">Ce que j’ai conçu et réalisé.</p>
-<div class="grille">
+  <main id="contenu">
+    <!-- ==================== ACCUEIL ==================== -->
+    <section class="hero" id="accueil" aria-label="Présentation">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Portfolio</p>
+          <h1>Hadir Mejri</h1>
+          <p class="subtitle">Étudiante ingénieure</p>
+          <p class="intro">
+            Étudiante en 3<sup>e</sup> année du cycle ingénieur en informatique (génie logiciel) à l'ISIMS de Sfax.
+            Je conçois des solutions qui relient le matériel, le logiciel et l'intelligence artificielle — des objets connectés
+            aux applications web, jusqu'à la visualisation 3D.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projets">Voir mes projets</a>
+            <a class="btn btn-outline" href="assets/cv/CV_Hadir_Mejri_IC-DT-P.pdf" target="_blank" rel="noopener" download>Télécharger mon CV</a>
+            <a class="btn btn-outline" href="#contact">Me contacter</a>
+          </div>
+          <div class="hero-meta">
+            <span>Sfax, Tunisie</span>
+            <span>ISIMS — Génie logiciel</span>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <img src="assets/images/hadir-mejri.jpg" alt="Portrait de Hadir Mejri" width="592" height="592" fetchpriority="high" decoding="async">
+        </div>
+      </div>
+    </section>
 
-<article class="carte phare">
-<div class="type">Projet de fin d’année (PFA)</div>
-<h3>SIRH : système d’information des ressources humaines</h3>
-<p>Plateforme qui couvre le recrutement et la gestion des carrières : offres d’emploi, candidatures, entretiens, postes, compétences, formations, évaluations et mobilité interne. J’ai tout réalisé seule : un serveur Spring Boot de 20 contrôleurs, une interface Angular 19 et un service d’intelligence artificielle qui extrait les informations des CV, rapproche candidats et offres, aide à la gestion prévisionnelle des emplois et des compétences, et propose un assistant conversationnel.</p>
-<ul class="puces"><li>Spring Boot 3</li><li>JPA</li><li>Angular 19</li><li>Python</li><li>FastAPI</li><li>Traitement du langage naturel</li></ul>
-</article>
+    <!-- ==================== PROJETS ==================== -->
+    <section class="section" id="projets" aria-labelledby="titre-projets">
+      <div class="container">
+        <p class="eyebrow">Travaux sélectionnés</p>
+        <h2 class="section-title" id="titre-projets">Projets en vedette</h2>
+        <p class="section-lead">Des projets concrets en IoT embarqué, visualisation 3D, développement web et intelligence artificielle, du prototype matériel à l'application complète.</p>
 
-<article class="carte t">
-<div class="type">Projet publié</div>
-<h3>Gestion des déchets</h3>
-<p>Application publiée sur GitHub avec une base de qualité professionnelle : 20 tests automatisés, vérification continue avec GitHub Actions, conteneur Docker, documentation d’accueil et licence MIT.</p>
-<ul class="puces"><li>Spring Boot</li><li>Tests</li><li>GitHub Actions</li><li>Docker</li></ul>
-<p><a class="lien" href="https://github.com/Hadir11/gestion-dechets-backend">Voir le code sur GitHub</a></p>
-</article>
+        <div class="projects-grid">
 
-<article class="carte r">
-<div class="type">Projet web</div>
-<h3>Gestion des soutenances</h3>
-<p>Serveur Spring Boot pour organiser les soutenances : étudiants, enseignants, jurys, salles, créneaux, disponibilités et notes, avec huit contrôleurs et neuf entités.</p>
-<ul class="puces"><li>Spring Boot 3</li><li>JPA</li><li>Java 17</li><li>Maven</li></ul>
-</article>
+          <!-- Smart Doll -->
+          <article class="card featured">
+            <div class="project-content">
+              <p class="card-tag">Projet IoT &amp; systèmes embarqués — 2026</p>
+              <h3>Smart Doll — Système embarqué interactif IoT</h3>
+              <p class="meta-line">Toutes les fonctionnalités testées avec succès sur matériel réel.</p>
+              <p>
+                Conception d'une poupée intelligente interactive combinant électronique embarquée, communication réseau et application web.
+                Le système détecte les interactions physiques, joue des réponses audio, exécute des mouvements et communique en temps réel
+                avec un backend et une interface web.
+              </p>
+              <ul class="project-points">
+                <li><strong>Matériel :</strong> ESP32 + Wi-Fi, capteur MPU6050 (I2C, détection de secousse), microphone INMP441 (I2S), servo SG90 (lever, salut, baisser), amplificateur MAX98357A (I2S), LED RGB.</li>
+                <li><strong>Communication :</strong> MQTT (commandes, événements, audio) entre l'objet, le backend et l'application.</li>
+                <li><strong>Logiciel :</strong> backend FastAPI (authentification, base de données, routes, pipeline voix/LLM), application web, orchestration Docker Compose.</li>
+              </ul>
+              <ul class="tags" aria-label="Technologies Smart Doll">
+                <li>ESP32</li><li>C/C++</li><li>MQTT</li><li>I2C / I2S</li><li>FastAPI</li><li>Docker Compose</li><li>Web App</li>
+              </ul>
+            </div>
+            <div class="project-media">
+              <figure>
+                <div class="video-wrap">
+                  <video controls preload="metadata" poster="assets/images/poster-smart-doll.jpg" playsinline>
+                    <source src="assets/video/demo-smart-doll.mp4" type="video/mp4">
+                    Votre navigateur ne prend pas en charge la lecture vidéo.
+                    <a href="assets/video/demo-smart-doll.mp4">Télécharger la vidéo de démonstration</a>.
+                  </video>
+                </div>
+                <figcaption class="video-caption">Démonstration du prototype Smart Doll sur matériel réel (ESP32, capteurs, servo, audio).</figcaption>
+              </figure>
+            </div>
+          </article>
 
-</div>
-</section>
+          <!-- Animation 3D -->
+          <article class="card">
+            <p class="card-tag">Visualisation 3D</p>
+            <h3>Animation 3D « Un astronaute sur Mars »</h3>
+            <p>
+              Réalisation d'une animation 3D sous Autodesk 3ds Max : modélisation d'un environnement martien,
+              mise en scène d'un astronaute et d'une comète/cristal, travail sur les textures, l'éclairage, le son et le rendu final.
+            </p>
+            <figure>
+              <div class="video-wrap">
+                <video controls preload="metadata" poster="assets/images/poster-mars.jpg" playsinline>
+                  <source src="assets/video/animation-astronaute-mars.mp4" type="video/mp4">
+                  Votre navigateur ne prend pas en charge la lecture vidéo.
+                  <a href="assets/video/animation-astronaute-mars.mp4">Télécharger la vidéo</a>.
+                </video>
+              </div>
+              <figcaption class="video-caption">Rendu final de l'animation 3D — environnement martien (Autodesk 3ds Max).</figcaption>
+            </figure>
+            <ul class="tags" aria-label="Technologies animation 3D">
+              <li>Autodesk 3ds Max</li><li>Modélisation 3D</li><li>Textures</li><li>Éclairage</li><li>Rendu</li>
+            </ul>
+          </article>
 
-<section id="domaines">
-<h2>Autres domaines</h2>
-<p class="sous">Mes réalisations en ERP, en mobile et en objets connectés.</p>
-<div class="grille">
-<article class="carte a">
-<h3>ERP avec Odoo</h3>
-<p>Mise en place d’une entreprise fictive de cosmétiques et de soins beauté, Hadir’s Beauty, sous Odoo 19 : paiements, promotions, stocks, fabrication et rapports, en dinar tunisien.</p>
-<ul class="puces"><li>Odoo 19</li><li>Stocks</li><li>Fabrication</li><li>Rapports</li></ul>
-</article>
-<article class="carte">
-<h3>Développement mobile</h3>
-<p>Applications Android en Kotlin avec Jetpack Compose et Material 3, ainsi qu’une première application en Java et XML, testées sur un vrai téléphone.</p>
-<ul class="puces"><li>Kotlin</li><li>Jetpack Compose</li><li>Material 3</li><li>Android Studio</li></ul>
-</article>
-<article class="carte t">
-<h3>Objets connectés : Smart Doll</h3>
-<p>Conception d’une poupée intelligente qui aide les enfants à apprendre de façon ludique : elle écoute l’enfant, lui pose des questions sur les mathématiques, la lecture ou les sciences, évalue ses réponses et adapte la difficulté à son niveau. Une application permet aux parents de suivre les progrès et de configurer les activités, avec des échanges sécurisés.</p>
-<ul class="puces"><li>Microcontrôleur</li><li>Capteurs et actionneurs</li><li>Reconnaissance vocale</li><li>MQTT ou HTTP</li><li>Apprentissage adaptatif</li></ul>
-<p>Projet en cours, mené en équipe : nous faisons tout ensemble, de l’achat du matériel jusqu’au développement, sans répartition des rôles.</p>
-</article>
-</div>
-</section>
+          <!-- Galerie Objets 3D -->
+          <article class="card">
+            <p class="card-tag">Visualisation 3D</p>
+            <h3>Galerie — Objets &amp; textures 3D</h3>
+            <p>Aperçu d'objets et de textures réalisés pour la scène 3D (cliquez sur une image pour l'agrandir).</p>
+            <div class="gallery-grid" aria-label="Galerie d'objets 3D">
+              <figure class="gallery-item">
+                <button class="gallery-btn" type="button"
+                  data-full="assets/images/objets3d/vue-objets-3d.jpg"
+                  data-alt="Vue d'ensemble des objets 3D de la scène martienne"
+                  data-caption="Vue d'ensemble des objets 3D de la scène martienne">
+                  <img src="assets/images/objets3d/vue-objets-3d.jpg" alt="Vue d'ensemble des objets 3D de la scène martienne" loading="lazy" width="1600" height="844">
+                </button>
+                <figcaption>Vue d'ensemble des objets 3D</figcaption>
+              </figure>
+              <figure class="gallery-item">
+                <button class="gallery-btn" type="button"
+                  data-full="assets/images/objets3d/texture-terre-mars.jpg"
+                  data-alt="Texture de la surface martienne"
+                  data-caption="Texture de la surface martienne utilisée pour l'environnement">
+                  <img src="assets/images/objets3d/texture-terre-mars.jpg" alt="Texture de la surface martienne" loading="lazy" width="720" height="1280">
+                </button>
+                <figcaption>Texture — surface martienne</figcaption>
+              </figure>
+              <figure class="gallery-item">
+                <button class="gallery-btn" type="button"
+                  data-full="assets/images/objets3d/texture-pierre-mars.jpg"
+                  data-alt="Texture de roche martienne"
+                  data-caption="Texture de roche martienne (détail)">
+                  <img src="assets/images/objets3d/texture-pierre-mars.jpg" alt="Texture de roche martienne" loading="lazy" width="736" height="1306">
+                </button>
+                <figcaption>Texture — roche martienne</figcaption>
+              </figure>
+              <figure class="gallery-item">
+                <button class="gallery-btn" type="button"
+                  data-full="assets/images/objets3d/texture-comete-feu.jpg"
+                  data-alt="Texture feu utilisée pour la comète"
+                  data-caption="Texture feu utilisée pour la comète / cristal">
+                  <img src="assets/images/objets3d/texture-comete-feu.jpg" alt="Texture feu pour la comète" loading="lazy" width="474" height="712">
+                </button>
+                <figcaption>Texture — comète / feu</figcaption>
+              </figure>
+              <figure class="gallery-item">
+                <button class="gallery-btn" type="button"
+                  data-full="assets/images/objets3d/texture-feu.jpg"
+                  data-alt="Texture incandescente pour effets visuels"
+                  data-caption="Texture incandescente pour les effets visuels de la scène">
+                  <img src="assets/images/objets3d/texture-feu.jpg" alt="Texture incandescente pour effets visuels" loading="lazy" width="1600" height="1000">
+                </button>
+                <figcaption>Texture — effet incandescent</figcaption>
+              </figure>
+              <figure class="gallery-item">
+                <button class="gallery-btn" type="button"
+                  data-full="assets/images/objets3d/ciel-etoile.jpg"
+                  data-alt="Texture de ciel étoilé pour l'arrière-plan spatial"
+                  data-caption="Texture de ciel étoilé pour l'arrière-plan spatial">
+                  <img src="assets/images/objets3d/ciel-etoile.jpg" alt="Texture de ciel étoilé" loading="lazy" width="606" height="1136">
+                </button>
+                <figcaption>Texture — ciel étoilé</figcaption>
+              </figure>
+            </div>
+          </article>
 
-<section id="competences">
-<h2>Compétences</h2>
-<p class="sous">Les outils que j’utilise.</p>
-<div class="grille">
-<div class="carte"><h3>Serveur</h3><ul class="puces"><li>Java</li><li>Spring Boot</li><li>JPA</li><li>Spring Security et JWT</li></ul></div>
-<div class="carte t"><h3>Web</h3><ul class="puces"><li>Angular</li><li>Tailwind CSS</li><li>Signals</li></ul></div>
-<div class="carte r"><h3>Intelligence artificielle</h3><ul class="puces"><li>Python</li><li>FastAPI</li><li>Traitement du langage naturel</li></ul></div>
-<div class="carte a"><h3>Mobile</h3><ul class="puces"><li>Kotlin</li><li>Jetpack Compose</li><li>Java et XML</li></ul></div>
-<div class="carte"><h3>Gestion d’entreprise</h3><ul class="puces"><li>Odoo</li></ul></div>
-<div class="carte t"><h3>Outils</h3><ul class="puces"><li>Git et GitHub</li><li>GitHub Actions</li><li>Docker</li><li>JUnit</li></ul></div>
-</div>
-</section>
+          <!-- SIRH -->
+          <article class="card featured">
+            <div class="project-content">
+              <p class="card-tag">PFA — ArabSoft (été 2026)</p>
+              <h3>SIRH intelligent — Plateforme RH &amp; IA</h3>
+              <p class="meta-line">Projet de fin d'année réalisé chez ArabSoft, en méthode Agile Scrum (8 sprints).</p>
+              <p>
+                Conception et développement d'une plateforme SIRH qui centralise la gestion des ressources humaines :
+                recrutement (offres, candidatures, entretiens), gestion des compétences, formations, évaluations
+                et planification des carrières (GPEC). La plateforme intègre un service d'intelligence artificielle
+                pour assister le recrutement et l'aide à la décision RH.
+              </p>
+              <ul class="project-points">
+                <li><strong>Full stack :</strong> backend Spring Boot (Java 17) / API REST sécurisées par JWT, frontend Angular, base PostgreSQL.</li>
+                <li><strong>Microservice IA :</strong> service Python FastAPI avec Sentence-BERT pour l'extraction de compétences et le matching sémantique CV/offres, plus un chatbot RH basé sur une approche RAG.</li>
+                <li><strong>Fonctionnel :</strong> tableaux de bord par rôle, gestion du recrutement et de la GPEC, architecture résiliente lorsque le service IA est indisponible.</li>
+              </ul>
+              <ul class="tags" aria-label="Technologies SIRH">
+                <li>Java 17</li><li>Spring Boot</li><li>Angular</li><li>PostgreSQL</li><li>FastAPI</li><li>Sentence-BERT</li><li>RAG</li><li>JWT</li><li>Microservices</li><li>Scrum</li>
+              </ul>
+            </div>
+            <div class="project-media">
+              <div class="gallery-grid sirh-gallery" aria-label="Captures de la plateforme SIRH">
+                <figure class="gallery-item">
+                  <button class="gallery-btn" type="button"
+                    data-full="assets/images/sirh/sirh-architecture.jpg"
+                    data-alt="Schéma de l'architecture globale de la plateforme SIRH"
+                    data-caption="Architecture globale de la plateforme SIRH (microservices, IA, web).">
+                    <img src="assets/images/sirh/sirh-architecture.jpg" alt="Schéma de l'architecture globale de la plateforme SIRH" loading="lazy" width="1400" height="826">
+                  </button>
+                  <figcaption>Architecture globale</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                  <button class="gallery-btn" type="button"
+                    data-full="assets/images/sirh/sirh-interface-1.jpg"
+                    data-alt="Capture de l'interface de la plateforme SIRH, module de gestion"
+                    data-caption="Interface de la plateforme SIRH — module de gestion.">
+                    <img src="assets/images/sirh/sirh-interface-1.jpg" alt="Capture de l'interface de la plateforme SIRH, module de gestion" loading="lazy" width="1400" height="648">
+                  </button>
+                  <figcaption>Interface — gestion RH</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                  <button class="gallery-btn" type="button"
+                    data-full="assets/images/sirh/sirh-interface-2.jpg"
+                    data-alt="Capture du tableau de bord de la plateforme SIRH"
+                    data-caption="Tableau de bord de la plateforme SIRH.">
+                    <img src="assets/images/sirh/sirh-interface-2.jpg" alt="Capture du tableau de bord de la plateforme SIRH" loading="lazy" width="1400" height="645">
+                  </button>
+                  <figcaption>Tableau de bord</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                  <button class="gallery-btn" type="button"
+                    data-full="assets/images/sirh/sirh-interface-3.jpg"
+                    data-alt="Capture d'une fonctionnalité de la plateforme SIRH"
+                    data-caption="Fonctionnalité de la plateforme SIRH.">
+                    <img src="assets/images/sirh/sirh-interface-3.jpg" alt="Capture d'une fonctionnalité de la plateforme SIRH" loading="lazy" width="1400" height="653">
+                  </button>
+                  <figcaption>Fonctionnalité RH</figcaption>
+                </figure>
+              </div>
+              <p class="video-caption">Captures issues du rapport de projet (aperçu de l'interface et de l'architecture).</p>
+            </div>
+          </article>
 
-<section class="contact" id="contact">
-<h2>Contact</h2>
-<p>Je cherche un stage PFE. Écris-moi !</p>
-<p><a href="mailto:hadirmejri41@gmail.com">hadirmejri41@gmail.com</a></p>
-<p><a href="tel:+21651216770">51 216 770</a></p>
-<p><a href="https://www.linkedin.com/in/hadir-mejri-63297a288/">Mon profil LinkedIn</a> · <a href="https://github.com/Hadir11">Mon profil GitHub</a></p>
-</section>
-</main>
+          <!-- SmartShelf -->
+          <article class="card">
+            <p class="card-tag">Projet personnel — Vision par ordinateur</p>
+            <h3>SmartShelf — Assistant d'inventaire intelligent</h3>
+            <p>
+              Assistant d'inventaire qui combine vision par ordinateur et prévision de la demande pour faciliter le suivi des stocks.
+              Le système analyse des images d'étagères pour détecter automatiquement les produits, puis estime les besoins à venir
+              afin d'anticiper les ruptures.
+            </p>
+            <ul class="project-points">
+              <li><strong>Vision :</strong> détection de produits sur images d'étagères avec YOLO et OpenCV.</li>
+              <li><strong>Prévision :</strong> module d'estimation des besoins pour aider à la décision de réapprovisionnement.</li>
+              <li><strong>Application :</strong> interface Angular, API FastAPI et base PostgreSQL.</li>
+            </ul>
+            <ul class="tags" aria-label="Technologies SmartShelf">
+              <li>Python</li><li>YOLO</li><li>OpenCV</li><li>FastAPI</li><li>Angular</li><li>PostgreSQL</li>
+            </ul>
+          </article>
+
+          <!-- Gestion des déchets -->
+          <article class="card">
+            <p class="card-tag">Projet académique — Publié sur GitHub</p>
+            <h3>Application de gestion des déchets</h3>
+            <p>
+              Développement du backend REST d'une application de gestion des déchets, avec une attention particulière
+              à la qualité du code et à la fiabilité des livraisons.
+            </p>
+            <ul class="project-points">
+              <li><strong>Qualité :</strong> tests automatisés et pipeline d'intégration continue (GitHub Actions).</li>
+              <li><strong>Déploiement :</strong> application conteneurisée avec Docker, code source publié sur GitHub.</li>
+            </ul>
+            <ul class="tags" aria-label="Technologies gestion des déchets">
+              <li>Java</li><li>Spring Boot</li><li>REST API</li><li>Tests</li><li>CI / GitHub Actions</li><li>Docker</li>
+            </ul>
+            <div class="card-links">
+              <a href="https://github.com/Hadir11/gestion-dechets-backend" target="_blank" rel="noopener noreferrer">Voir le code sur GitHub &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Gestion des soutenances -->
+          <article class="card">
+            <p class="card-tag">Projet académique — Full Stack</p>
+            <h3>Application de gestion des soutenances</h3>
+            <p>
+              Application web pour organiser les soutenances de projets de fin d'études : gestion des étudiants,
+              enseignants, jurys, salles, créneaux et disponibilités, avec saisie et suivi des notes.
+            </p>
+            <ul class="project-points">
+              <li><strong>Backend :</strong> API Spring Boot structurée autour des entités métier (soutenances, jurys, salles, planification).</li>
+              <li><strong>Full stack :</strong> projet réalisé dans le cadre de mon parcours Spring Boot / Angular / Node.js.</li>
+            </ul>
+            <ul class="tags" aria-label="Technologies gestion des soutenances">
+              <li>Java</li><li>Spring Boot</li><li>Angular</li><li>Node.js</li><li>REST API</li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== COMPÉTENCES ==================== -->
+    <section class="section section-alt" id="competences" aria-labelledby="titre-competences">
+      <div class="container">
+        <p class="eyebrow">Savoir-faire</p>
+        <h2 class="section-title" id="titre-competences">Compétences</h2>
+        <p class="section-lead">Les technologies et outils que j'utilise dans mes projets.</p>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>IoT &amp; embarqué</h3>
+            <ul>
+              <li>ESP32, Wi-Fi</li>
+              <li>Capteurs : MPU6050, INMP441</li>
+              <li>Actionneurs : servo, LED, audio I2S</li>
+              <li>MQTT, I2C, I2S</li>
+              <li>Prototypage matériel</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>3D &amp; visualisation</h3>
+            <ul>
+              <li>Autodesk 3ds Max</li>
+              <li>Modélisation &amp; texturing</li>
+              <li>Éclairage &amp; rendu</li>
+              <li>Animation 3D</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>Langages</h3>
+            <ul>
+              <li>Java</li>
+              <li>Python</li>
+              <li>C / C++</li>
+              <li>TypeScript / JavaScript</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>Développement web</h3>
+            <ul>
+              <li>Angular</li>
+              <li>Spring Boot</li>
+              <li>FastAPI</li>
+              <li>HTML / CSS</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>IA &amp; données</h3>
+            <ul>
+              <li>YOLO / OpenCV (vision)</li>
+              <li>Sentence-BERT, RAG</li>
+              <li>NLP / pipeline voix-LLM</li>
+              <li>Prévision de la demande</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>Bases de données</h3>
+            <ul>
+              <li>PostgreSQL</li>
+              <li>MySQL</li>
+              <li>Modélisation de données</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>Architecture &amp; outils</h3>
+            <ul>
+              <li>Git / GitHub</li>
+              <li>Docker / Docker Compose</li>
+              <li>CI (GitHub Actions)</li>
+              <li>Microservices, REST, JWT</li>
+              <li>Scrum</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>Méthodes</h3>
+            <ul>
+              <li>Conception orientée objet</li>
+              <li>Tests &amp; qualité logicielle</li>
+              <li>Travail en équipe agile</li>
+              <li>Documentation technique</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FORMATION ==================== -->
+    <section class="section" id="formation" aria-labelledby="titre-formation">
+      <div class="container">
+        <p class="eyebrow">Parcours</p>
+        <h2 class="section-title" id="titre-formation">Formation &amp; certifications</h2>
+        <p class="section-lead">Mon parcours académique, mes certifications et mes langues.</p>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-date">2024 — Aujourd'hui</div>
+            <div class="timeline-body">
+              <h3>Cycle ingénieur en informatique — Génie logiciel</h3>
+              <p>Institut Supérieur d'Informatique et de Multimédia de Sfax (ISIMS), Sfax.</p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">2022 — 2024</div>
+            <div class="timeline-body">
+              <h3>Cycle préparatoire intégré</h3>
+              <p>Institut Supérieur d'Informatique et de Multimédia de Sfax (ISIMS), Sfax.</p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">2022</div>
+            <div class="timeline-body">
+              <h3>Baccalauréat scientifique</h3>
+              <p>Diplôme du baccalauréat, section scientifique.</p>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="subsection-title">Certifications</h3>
+        <div class="certs-grid">
+          <article class="cert-card">
+            <h3>Java — Certificat</h3>
+            <p>Certification en programmation Java (2023).</p>
+          </article>
+          <article class="cert-card">
+            <h3>Python — Certificat</h3>
+            <p>Certification en programmation Python (2022).</p>
+          </article>
+          <article class="cert-card">
+            <h3>Anglais — Niveau B2</h3>
+            <p>Certification de niveau B2 en anglais.</p>
+          </article>
+        </div>
+
+        <h3 class="subsection-title">Langues</h3>
+        <ul class="lang-list" aria-label="Langues">
+          <li><strong>Arabe</strong> — natif</li>
+          <li><strong>Anglais</strong> — B2</li>
+          <li><strong>Français</strong> — B2</li>
+          <li><strong>Espagnol</strong> — bases</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section class="section section-alt" id="contact" aria-labelledby="titre-contact">
+      <div class="container">
+        <p class="eyebrow">Échangeons</p>
+        <h2 class="section-title" id="titre-contact">Contact</h2>
+        <div class="contact-grid">
+          <div class="contact-intro">
+            <p>
+              Je suis intéressée par les projets à l'intersection de l'IoT, des systèmes embarqués et de la visualisation 3D.
+              N'hésitez pas à me contacter pour une opportunité, une collaboration ou un échange.
+            </p>
+            <p>Basée à Sfax, Tunisie.</p>
+          </div>
+          <div class="contact-cards">
+            <div class="contact-card">
+              <span class="label">E-mail</span>
+              <a href="mailto:hadirmejri41@gmail.com">hadirmejri41@gmail.com</a>
+            </div>
+            <div class="contact-card">
+              <span class="label">Téléphone</span>
+              <a href="tel:+21651216770">+216 51 216 770</a>
+            </div>
+            <div class="contact-card">
+              <span class="label">LinkedIn</span>
+              <a href="https://www.linkedin.com/in/hadir-mejri-63297a288/" target="_blank" rel="noopener noreferrer">linkedin.com/in/hadir-mejri-63297a288</a>
+            </div>
+            <div class="contact-card">
+              <span class="label">GitHub</span>
+              <a href="https://github.com/Hadir11" target="_blank" rel="noopener noreferrer">github.com/Hadir11</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Hadir Mejri. Tous droits réservés.</p>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/hadir-mejri-63297a288/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/Hadir11" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="mailto:hadirmejri41@gmail.com">E-mail</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox (galerie) -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Image agrandie">
+    <div class="lightbox-inner">
+      <figure class="lightbox-figure">
+        <img class="lightbox-img" src="" alt="">
+        <figcaption class="lightbox-caption"></figcaption>
+      </figure>
+      <div class="lightbox-controls">
+        <button type="button" class="lb-btn lb-prev" aria-label="Image précédente">&#8592; Précédent</button>
+        <span class="lb-counter" aria-live="polite"></span>
+        <button type="button" class="lb-btn lb-next" aria-label="Image suivante">Suivant &#8594;</button>
+        <button type="button" class="lb-btn lb-close" aria-label="Fermer la vue agrandie">Fermer &#10005;</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
 </body>
 </html>
