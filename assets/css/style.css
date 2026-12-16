@@ -174,37 +174,8 @@ ul{padding:0;list-style:none}
   .card,.skill-card,.timeline-item,.cert-card,.contact-card{box-shadow:none}
 }
 
-/* SIRH gallery inside featured card */
+/* Featured galleries (same style as SIRH) */
 .sirh-gallery{grid-template-columns:repeat(2,1fr);gap:.8rem}
 .sirh-gallery .gallery-item figcaption{font-size:.8rem;padding:.55rem .7rem}
 @media (max-width: 720px){.sirh-gallery{grid-template-columns:1fr 1fr}}
 @media (max-width: 420px){.sirh-gallery{grid-template-columns:1fr}}
-
-.smartshelf-gallery{grid-template-columns:repeat(4,1fr);gap:.8rem}
-.smartshelf-gallery .gallery-item figcaption,.dechets-gallery .gallery-item figcaption{font-size:.8rem;padding:.55rem .7rem}
-
-/* Collage gallery (like portfolio screenshot mockup) */
-.dechets-gallery,.smartshelf-gallery{grid-template-columns:repeat(12,1fr);gap:.75rem;align-items:stretch}
-.dechets-gallery .gallery-item,.smartshelf-gallery .gallery-item{display:flex;flex-direction:column}
-.dechets-gallery .gallery-btn,.smartshelf-gallery .gallery-btn{flex:1;display:flex}
-.dechets-gallery .gallery-btn img,.smartshelf-gallery .gallery-btn img{aspect-ratio:auto;height:100%;min-height:170px;object-fit:cover}
-.dechets-gallery .gallery-item:nth-child(1),.smartshelf-gallery .gallery-item:nth-child(1){grid-column:span 7}
-.dechets-gallery .gallery-item:nth-child(2),.smartshelf-gallery .gallery-item:nth-child(2){grid-column:span 5}
-.dechets-gallery .gallery-item:nth-child(3),.smartshelf-gallery .gallery-item:nth-child(3){grid-column:span 4}
-.dechets-gallery .gallery-item:nth-child(4),.smartshelf-gallery .gallery-item:nth-child(4){grid-column:span 4}
-.dechets-gallery .gallery-item:nth-child(5),.smartshelf-gallery .gallery-item:nth-child(5){grid-column:span 4}
-.dechets-gallery .gallery-item:nth-child(6),.smartshelf-gallery .gallery-item:nth-child(6){grid-column:span 6}
-.dechets-gallery .gallery-item:nth-child(7),.smartshelf-gallery .gallery-item:nth-child(7){grid-column:span 6}
-.dechets-gallery .gallery-item:only-child,.smartshelf-gallery .gallery-item:only-child{grid-column:span 12}
-/* 4-item balance (SmartShelf) */
-.smartshelf-gallery .gallery-item:nth-child(4):nth-last-child(1){grid-column:span 8}
-.smartshelf-gallery .gallery-item:nth-child(3):nth-last-child(2){grid-column:span 4}
-
-@media (max-width: 900px){
-  .smartshelf-gallery,.dechets-gallery{grid-template-columns:repeat(2,1fr)}
-  .dechets-gallery .gallery-item,.smartshelf-gallery .gallery-item{grid-column:span 1 !important}
-  .dechets-gallery .gallery-btn img,.smartshelf-gallery .gallery-btn img{min-height:140px;aspect-ratio:4/3}
-}
-@media (max-width: 420px){
-  .smartshelf-gallery,.dechets-gallery{grid-template-columns:1fr}
-}
