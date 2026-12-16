@@ -381,27 +381,38 @@
             </div>
           </article>
 
-          <!-- Gestion des déchets -->
+                    <!-- Gestion des déchets -->
           <article class="card">
-            <p class="card-tag">Projet académique — Publié sur GitHub</p>
+            <p class="card-tag">Projet académique - Full Stack</p>
             <h3>Application de gestion des déchets</h3>
             <p>
-              Développement du backend REST d'une application de gestion des déchets, avec une attention particulière
-              à la qualité du code et à la fiabilité des livraisons.
+              Application web de suivi des points de collecte urbains : visualisation cartographique, consultation des points
+              et de leur état/remplissage, avec un backend REST.
             </p>
+            <div class="gallery-grid" aria-label="Capture du projet gestion des déchets">
+              <figure class="gallery-item">
+                <button class="gallery-btn" type="button"
+                  data-full="assets/images/dechets-map.png"
+                  data-alt="Carte des points de collecte"
+                  data-caption="Carte interactive des points de collecte (Tunis) avec niveau de remplissage.">
+                  <img src="assets/images/dechets-map.png" alt="Carte des points de collecte" loading="lazy">
+                </button>
+                <figcaption>Carte des points de collecte</figcaption>
+              </figure>
+            </div>
             <ul class="project-points">
-              <li><strong>Qualité :</strong> tests automatisés et pipeline d'intégration continue (GitHub Actions).</li>
-              <li><strong>Déploiement :</strong> application conteneurisée avec Docker, code source publié sur GitHub.</li>
+              <li><strong>Carte :</strong> affichage des points de collecte sur carte interactive (Leaflet / OpenStreetMap).</li>
+              <li><strong>Backend :</strong> API REST Spring Boot + MongoDB, sécurisée (JWT) et conteneurisable (Docker).</li>
             </ul>
             <ul class="tags" aria-label="Technologies gestion des déchets">
-              <li>Java</li><li>Spring Boot</li><li>REST API</li><li>Tests</li><li>CI / GitHub Actions</li><li>Docker</li>
+              <li>Angular</li><li>Leaflet</li><li>Java</li><li>Spring Boot</li><li>MongoDB</li><li>Docker</li>
             </ul>
             <div class="card-links">
-              <a href="https://github.com/Hadir11/gestion-dechets-backend" target="_blank" rel="noopener noreferrer">Voir le code sur GitHub &rarr;</a>
+              <a class="btn small" href="https://github.com/Hadir11/gestion-dechets-backend" target="_blank" rel="noopener noreferrer">Voir le code sur GitHub &rarr;</a>
             </div>
           </article>
 
-          <!-- Gestion des soutenances -->
+<!-- Gestion des soutenances -->
           <article class="card">
             <p class="card-tag">Projet académique — Full Stack</p>
             <h3>Application de gestion des soutenances</h3>
