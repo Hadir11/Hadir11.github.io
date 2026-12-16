@@ -381,15 +381,24 @@
             </div>
           </article>
 
-                    <!-- Gestion des déchets -->
+                              <!-- Gestion des déchets -->
           <article class="card">
             <p class="card-tag">Projet académique - Full Stack</p>
             <h3>Application de gestion des déchets</h3>
             <p>
-              Application web de suivi des points de collecte urbains : visualisation cartographique, consultation des points
-              et de leur état/remplissage, avec un backend REST.
+              Application web de suivi des points de collecte urbains : tableau de bord, carte interactive, gestion des alertes
+              et des tournées, avec backend REST sécurisé.
             </p>
-            <div class="gallery-grid" aria-label="Capture du projet gestion des déchets">
+            <div class="gallery-grid smartshelf-gallery" aria-label="Captures du projet gestion des déchets">
+              <figure class="gallery-item">
+                <button class="gallery-btn" type="button"
+                  data-full="assets/images/dechets-dashboard.png"
+                  data-alt="Tableau de bord gestion des déchets"
+                  data-caption="Tableau de bord : vue d'ensemble de l'activité et des indicateurs.">
+                  <img src="assets/images/dechets-dashboard.png" alt="Tableau de bord gestion des déchets" loading="lazy">
+                </button>
+                <figcaption>Tableau de bord</figcaption>
+              </figure>
               <figure class="gallery-item">
                 <button class="gallery-btn" type="button"
                   data-full="assets/images/dechets-map.png"
@@ -397,15 +406,33 @@
                   data-caption="Carte interactive des points de collecte (Tunis) avec niveau de remplissage.">
                   <img src="assets/images/dechets-map.png" alt="Carte des points de collecte" loading="lazy">
                 </button>
-                <figcaption>Carte des points de collecte</figcaption>
+                <figcaption>Carte des points</figcaption>
+              </figure>
+              <figure class="gallery-item">
+                <button class="gallery-btn" type="button"
+                  data-full="assets/images/dechets-alertes.png"
+                  data-alt="Gestion des alertes"
+                  data-caption="Gestion des alertes signalées sur les points de collecte.">
+                  <img src="assets/images/dechets-alertes.png" alt="Gestion des alertes" loading="lazy">
+                </button>
+                <figcaption>Alertes</figcaption>
+              </figure>
+              <figure class="gallery-item">
+                <button class="gallery-btn" type="button"
+                  data-full="assets/images/dechets-tournees.png"
+                  data-alt="Gestion des tournées"
+                  data-caption="Suivi et organisation des tournées de collecte.">
+                  <img src="assets/images/dechets-tournees.png" alt="Gestion des tournées" loading="lazy">
+                </button>
+                <figcaption>Tournées</figcaption>
               </figure>
             </div>
             <ul class="project-points">
               <li><strong>Carte :</strong> affichage des points de collecte sur carte interactive (Leaflet / OpenStreetMap).</li>
-              <li><strong>Backend :</strong> API REST Spring Boot + MongoDB, sécurisée (JWT) et conteneurisable (Docker).</li>
+              <li><strong>Backend :</strong> API REST Spring Boot (JEE) + MongoDB, sécurisée (JWT) et conteneurisable (Docker).</li>
             </ul>
             <ul class="tags" aria-label="Technologies gestion des déchets">
-              <li>Angular</li><li>Leaflet</li><li>Java</li><li>Spring Boot</li><li>MongoDB</li><li>Docker</li>
+              <li>Angular</li><li>Next.js</li><li>Leaflet</li><li>Java</li><li>Spring Boot</li><li>MongoDB</li><li>Docker</li>
             </ul>
             <div class="card-links">
               <a class="btn small" href="https://github.com/Hadir11/gestion-dechets-backend" target="_blank" rel="noopener noreferrer">Voir le code sur GitHub &rarr;</a>
